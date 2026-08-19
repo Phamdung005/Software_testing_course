@@ -12,4 +12,24 @@ class NumberProcessorTest {
 
         assertEquals(10, result);
     }
+    @Test
+    void shouldHandleOnlyPositiveNumbers() {
+        int[] numbers = {1, 2, 3};
+
+        assertEquals(6, NumberProcessor.calculate(numbers));
+    }
+
+    @Test
+    void shouldHandleOnlyNegativeNumbers() {
+        int[] numbers = {-1, -2, -3};
+
+        assertEquals(6, NumberProcessor.calculate(numbers));
+    }
+
+    @Test
+    void shouldHandleEmptyArray() {
+        int[] numbers = {};
+
+        assertEquals(0, NumberProcessor.calculate(numbers));
+    }
 }
